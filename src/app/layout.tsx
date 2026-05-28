@@ -6,14 +6,14 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-displ
 const inter = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "PrestaSearch — Matching prestataires IA",
-  description: "Trouvez le bon prestataire en une phrase. Matching sémantique Gemini + Groq LLaMA 3.3 70B, recherche par image, chat IA.",
+  title: "Karohy.mg — Matching prestataires IA",
+  description: "Trouvez le bon prestataire en quelques secondes. Recherche sémantique + vision IA, streaming temps réel. Powered by Gemini + Groq.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${spaceGrotesk.variable} ${inter.variable}`}>
-      <body style={{ fontFamily: "var(--font-body)", background: "#fffbeb" }}>{children}</body>
+      <body style={{ fontFamily: "var(--font-body)", background: "#fef2f2" }}>{children}</body>
     </html>
   );
 }
